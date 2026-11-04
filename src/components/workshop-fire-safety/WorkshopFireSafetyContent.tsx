@@ -17,7 +17,7 @@ const sections = [
     ],
   },
   {
-    title: "3. Fire Risk Prevention",
+    title: "3. Fire Risk Prevention.",
     bullets: [
       "Flammable liquids, fuels, oils, solvents and other combustible materials should be stored and handled carefully.",
       "Smoking, open flames and unauthorised ignition sources should be prohibited in designated workshop areas.",
