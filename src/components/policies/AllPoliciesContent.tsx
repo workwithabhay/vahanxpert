@@ -17,7 +17,7 @@ import styles from './AllPolicies.module.css';
 export interface PolicyItem {
   id: string;
   title: string;
-  category: 'Safety & Workshop' | 'Customer & Privacy' | 'Parts & Warranty' | 'Vehicle Movement' | 'Claims & Billing';
+  category: 'Safety & Workshop' | 'Customer & Privacy' | 'Parts & Warranty' | 'Vehicle Movement' | 'Data Privacy' | 'Claims & Billing';
   points: string[];
   link: string;
   isInternal?: boolean;
