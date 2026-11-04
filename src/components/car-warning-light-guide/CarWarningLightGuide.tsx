@@ -823,7 +823,7 @@ export default function CarWarningLightGuide() {
 </div>
 
 <div className={styles.modalSection}>
-  <h3>What it could mean</h3>
+  <h3>What it could mean.</h3>
   <ul>
     {selected.causes.map((cause) => (
       <li key={cause}>{cause}</li>
