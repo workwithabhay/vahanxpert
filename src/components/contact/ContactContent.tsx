@@ -161,12 +161,18 @@ export default function ContactContent() {
                   <div className={styles.infoIconWrapper}>
                     <Phone size={20} />
                   </div>
-                  <div className={styles.infoTextCol}>
-                    <span className={styles.infoLabel}>Call Support</span>
-                    <a href="tel:+918930293896" className={styles.infoValue}>
-                      +91 8930293896
-                    </a>
-                  </div>
+      <div className={styles.infoTextCol}>
+  <span className={styles.infoLabel}>Call Support</span>
+  <div className={styles.infoNumbers}>
+    <a href="tel:+917889977024" className={styles.infoValue}>
+      +91 7889977024
+    </a>
+    <span className={styles.infoComma} aria-hidden="true">,</span>
+    <a href="tel:+918930293896" className={styles.infoValue}>
+      +91 8930293896
+    </a>
+  </div>
+</div>
                 </div>
 
                 <div className={styles.infoItem}>
@@ -176,7 +182,7 @@ export default function ContactContent() {
                   <div className={styles.infoTextCol}>
                     <span className={styles.infoLabel}>Working Hours</span>
                     <span className={styles.infoValue}>
-                      All day 24x7
+                      8 AM – 8 PM
                     </span>
                   </div>
                 </div>

@@ -15,6 +15,7 @@ export const footerColumns: FooterColumn[] = [
     links: [
       { label: 'About Us', href: '/about' },
       { label: 'Contact Us', href: '/contact' },
+      { label: 'Review Us', href: '/review' },
     ],
   },
   {

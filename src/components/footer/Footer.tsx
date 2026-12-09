@@ -142,13 +142,23 @@ export default function Footer() {
                 <div className={styles.contactIconWrapper}>
                   <HugeiconsIcon icon={Call02Icon} size={18} strokeWidth={2} />
                 </div>
-                <a
-                  href="tel:+918930293896"
-                  className={styles.contactLink}
-                  aria-label="Call VahanXpert support at +91 8930293896"
-                >
-                  +91 8930293896
-                </a>
+          <div className={styles.contactNumbers}>
+  <a
+    href="tel:+917889977024"
+    className={styles.contactLink}
+    aria-label="Call VahanXpert support at +91 7889977024"
+  >
+    +91 7889977024
+  </a>
+  <span className={styles.contactComma} aria-hidden="true">,</span>
+  <a
+    href="tel:+918930293896"
+    className={styles.contactLink}
+    aria-label="Call VahanXpert support at +91 8930293896"
+  >
+    +91 8930293896
+  </a>
+</div>
               </li>
 
               <li className={styles.contactItem}>
