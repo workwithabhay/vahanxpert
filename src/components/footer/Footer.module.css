@@ -198,7 +198,18 @@
 .contactLink:hover {
   color: #fbbf24;
 }
+.contactNumbers {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.4rem;
+}
 
+.contactComma {
+  color: #a1a1aa;
+  font-size: 0.88rem;
+  margin-left: -0.3rem;
+}
 .columnTitle {
   font-size: 0.95rem;
   font-weight: 700;

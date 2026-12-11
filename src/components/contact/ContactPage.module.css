@@ -257,6 +257,19 @@
 a.infoValue:hover {
   color: #f59e0b;
 }
+.infoNumbers {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 6px;
+}
+
+.infoComma {
+  color: #f4f4f5;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  margin-left: -4px;
+}
 
 .sidebarFooter {
   position: relative;
