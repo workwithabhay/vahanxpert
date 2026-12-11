@@ -160,7 +160,7 @@ function build(r: Recipe, rating: number, lang: Lang, work: string[], iss: strin
 }
 
 export default function ReviewContent() {
-  const [lang, setLang] = useState<Lang>("hi");
+  const [lang, setLang] = useState<Lang>("en");
   const [rating, setRating] = useState(0);
   const [work, setWork] = useState<string[]>([]);
   const [iss, setIss] = useState<string[]>([]);
