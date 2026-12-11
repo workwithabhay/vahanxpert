@@ -1,0 +1,430 @@
+
+.pageWrapper {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  background: #fffdf9;
+  color: #292524;
+  padding: 125px 20px 60px;
+}
+
+.ambientGlowTop,
+.ambientGlowMid {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.35;
+}
+
+.ambientGlowTop {
+  width: 420px;
+  height: 420px;
+  top: -220px;
+  right: -100px;
+  background: #fde7c2;
+}
+
+.ambientGlowMid {
+  width: 360px;
+  height: 360px;
+  top: 700px;
+  left: -220px;
+  background: #fff0d9;
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #78716c;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 35px;
+  transition: color 0.2s ease;
+}
+
+.backLink:hover {
+  color: #b7791f;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border: 1px solid #f2dfc3;
+  border-radius: 999px;
+  background: #fff8ed;
+  color: #a16207;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.title {
+  max-width: 760px;
+  margin: 0 auto 20px;
+  color: #292524;
+  font-size: clamp(30px, 5vw, 43px);
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.metaBar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  color: #78716c;
+  font-size: 12px;
+}
+
+.metaItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.metaItem svg {
+  color: #c18a3c;
+}
+
+.metaDivider {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #d6c6ad;
+}
+
+.contentCard {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.sectionCard,
+.contactCard,
+.docControlCard {
+  padding: 27px 30px;
+  border: 1px solid #eee7dc;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 5px 22px rgba(75, 55, 30, 0.035);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 17px;
+}
+
+.sectionNumber {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 10px;
+  background: #fff4e2;
+  color: #a16207;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.sectionTitle {
+  margin: 0;
+  color: #292524;
+  font-size: 18px;
+  line-height: 1.4;
+  font-weight: 750;
+  letter-spacing: -0.3px;
+}
+
+.sectionBody {
+  padding-left: 48px;
+  color: #57534e;
+  font-size: 14px;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+
+.sectionBody p {
+  margin: 0 0 13px;
+}
+
+.sectionBody p:last-child {
+  margin-bottom: 0;
+}
+
+.sectionBody strong {
+  color: #292524;
+  font-weight: 700;
+}
+
+.sectionBody a {
+  color: #a16207;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: #e8c994;
+  text-underline-offset: 3px;
+}
+
+.sectionBody a:hover {
+  color: #854d0e;
+  text-decoration-color: #a16207;
+}
+
+.sectionBody ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 10px 0 15px;
+  padding-left: 20px;
+}
+
+.sectionBody li {
+  padding-left: 4px;
+}
+
+.tableResponsive {
+  width: 100%;
+  margin: 18px 0;
+  overflow-x: auto;
+  border: 1px solid #eee7dc;
+  border-radius: 10px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.docTable {
+  width: 100%;
+  min-width: 570px;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.docTable th {
+  padding: 13px 14px;
+  background: #fff7eb;
+  color: #854d0e;
+  font-weight: 750;
+  border-bottom: 1px solid #eee1ce;
+}
+
+.docTable td {
+  padding: 13px 14px;
+  color: #57534e;
+  vertical-align: top;
+  border-bottom: 1px solid #f0ebe3;
+}
+
+.docTable tr:last-child td {
+  border-bottom: none;
+}
+
+.docTable tbody tr:hover {
+  background: #fffdf9;
+}
+
+.contactCard {
+  background: #fffaf2;
+  border-color: #f0dfc5;
+}
+
+.contactGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  padding-left: 48px;
+}
+
+.contactItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+}
+
+.contactIcon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 10px;
+  background: #fff0d8;
+  color: #a16207;
+}
+
+.contactItem > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.contactLabel {
+  display: block;
+  color: #a8a29e;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.contactValue {
+  display: block;
+  color: #44403c;
+  font-size: 13px;
+  line-height: 1.65;
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+a.contactValue:hover {
+  color: #a16207;
+}
+
+.resourceList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 20px !important;
+  padding: 0 !important;
+  list-style: none;
+}
+
+.resourceList li {
+  min-width: 0;
+}
+
+.resourceList a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+}
+
+.resourceList svg {
+  flex-shrink: 0;
+}
+
+.docControlCard {
+  background: #faf9f6;
+}
+
+.docControlGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 25px;
+  padding-left: 48px;
+}
+
+.docControlGrid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.docControlGrid strong {
+  color: #44403c;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.footer {
+  padding-top: 28px;
+  color: #a8a29e;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .pageWrapper {
+    padding: 105px 14px 40px;
+  }
+
+  .backLink {
+    margin-bottom: 27px;
+  }
+
+  .header {
+    margin-bottom: 27px;
+  }
+
+  .title {
+    font-size: 30px;
+    letter-spacing: -1px;
+  }
+
+  .metaBar {
+    gap: 10px;
+    font-size: 11px;
+  }
+
+  .sectionCard,
+  .contactCard,
+  .docControlCard {
+    padding: 21px 17px;
+    border-radius: 13px;
+  }
+
+  .sectionHeader {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .sectionTitle {
+    padding-top: 5px;
+    font-size: 16px;
+  }
+
+  .sectionBody {
+    padding-left: 0;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .contactGrid,
+  .docControlGrid {
+    grid-template-columns: 1fr;
+    padding-left: 0;
+    gap: 17px;
+  }
+
+  .resourceList {
+    grid-template-columns: 1fr;
+  }
+
+  .docTable {
+    font-size: 11px;
+  }
+
+  .docTable th,
+  .docTable td {
+    padding: 11px 10px;
+  }
+}
