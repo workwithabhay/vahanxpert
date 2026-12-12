@@ -521,6 +521,20 @@ export const ALL_POLICIES_DATA: PolicyItem[] = [
   isInternal: true,
 },
 
+{
+  id: '36',
+  title: 'Social Media & API Services Privacy Policy',
+  category: 'Data Privacy',
+  points: [
+    'Explains how VahanXpert Auto Post uses official social media platform APIs.',
+    'Covers YouTube, Google Business Profile, Facebook, Instagram, LinkedIn and X.',
+    'Describes API data access, storage, security, retention and deletion.',
+    'Explains how authorised staff can revoke platform access and request data deletion.',
+  ],
+  link: '/social-media-policy',
+  isInternal: true,
+},
+
 
 ];
 
@@ -594,7 +608,7 @@ export default function AllPoliciesContent() {
           </motion.h1>
 
           <motion.p className={styles.pageDescription} variants={fadeInUp}>
-            Explore our comprehensive framework of 35 operational, safety, customer protection,
+            Explore our comprehensive framework of 36 operational, safety, customer protection,
             and workshop governance policies designed to ensure transparent and reliable car care.
           </motion.p>
         </motion.div>
