@@ -67,7 +67,7 @@ export default function ProudPartnersSection() {
               status=""
               statusColor="#22c55e"
            
-              avatarUrl="/partners/mytvs.png"
+              avatarUrl="/main/partners/mytvs.png"
               holo={0.7}
               glare={0.4}
               tiltStrength={14}

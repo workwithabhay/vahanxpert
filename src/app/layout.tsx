@@ -69,7 +69,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/mechanic-vw.png",
+        url: "/main/mechanic-vw.png",
         width: 1200,
         height: 630,
         alt: "VahanXpert - Best Car Repair & Insurance Claim Workshop in Nohar",
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
     title: "VahanXpert | Best Car Repair & Insurance Claims in Nohar",
     description:
       "Top-rated multi-brand car service, accidental repairs & cashless insurance claims in Nohar, Rajasthan.",
-    images: ["/mechanic-vw.png"],
+    images: ["/main/mechanic-vw.png"],
   },
   robots: {
     index: true,
@@ -96,10 +96,10 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: "/favicon.png", type: "image/png" },
+      { url: "/main/favicon.png", type: "image/png" },
     ],
-    shortcut: "/favicon.png",
-    apple: "/favicon.png",
+    shortcut: "/main/favicon.png",
+    apple: "/main/favicon.png",
   },
   other: {
     "geo.region": "IN-RJ",
@@ -115,13 +115,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${plusJakartaSans.variable} ${geistSans.variable} ${geistMono.variable}`}>
+    <html lang="en" className={`${plusJakartaSans.variable} ${geistSans.variable} ${geistMono.variable}`} suppressHydrationWarning>
       <head>
-        <link rel="icon" href="/favicon.png" type="image/png" sizes="any" />
-        <link rel="apple-touch-icon" href="/favicon.png" />
+        <link rel="icon" href="/main/favicon.png" type="image/png" sizes="any" />
+        <link rel="apple-touch-icon" href="/main/favicon.png" />
         <JsonLd />
       </head>
-      <body>{children}</body>
+      <body suppressHydrationWarning>{children}</body>
     </html>
   );
 }

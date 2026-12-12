@@ -105,7 +105,7 @@ Experience professional car servicing, quality repairs, and hassle-free insuranc
               transition={{ duration: 0.9, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
             >
               <Image
-                src="/hero.png"
+                src="/main/hero.png"
                 alt="Smiling Mechanic with Open-hood VW"
                 width={1303}
                 height={1207}

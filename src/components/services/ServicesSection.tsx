@@ -10,7 +10,7 @@ export const servicesData: ServiceItem[] = [
    
     title: 'Periodic Maintenance',
     description: 'Complete multi-point vehicle service, synthetic engine oil replacement, filter changes, and 40+ precision safety checkups.',
-    imageSrc: '/services/periodic-maintenance.jpg',
+    imageSrc: '/main/services/periodic-maintenance.jpg',
     imageAlt: 'VahanXpert Indian mechanic performing periodic car maintenance in modern garage',
     ctaText: 'Book Service',
     ctaHref: '/services',
@@ -21,7 +21,7 @@ export const servicesData: ServiceItem[] = [
    
     title: 'Cashless Insurance Claims',
     description: '100% cashless accident claim processing with 50+ network insurers, on-site surveyor coordination, and zero-hassle documentation.',
-    imageSrc: '/services/claim-assistance.jpg',
+    imageSrc: '/main/services/claim-assistance.jpg',
     imageAlt: 'VahanXpert insurance claim advisor and surveyor inspecting car in garage',
     ctaText: 'Claim Assistance',
     ctaHref: '/insurance-claims',
@@ -32,7 +32,7 @@ export const servicesData: ServiceItem[] = [
    
     title: 'Engine & Diagnostics',
     description: 'Computerized ECU scanning, engine troubleshooting, battery load testing, sensor calibration, and electronic fault resolution.',
-    imageSrc: '/services/diagnostics.jpg',
+    imageSrc: '/main/services/diagnostics.jpg',
     imageAlt: 'VahanXpert Indian technician scanning engine with computerized diagnostic tool',
     ctaText: 'Diagnose Vehicle',
     ctaHref: '/services',
@@ -43,7 +43,7 @@ export const servicesData: ServiceItem[] = [
    
     title: 'Denting & Painting',
     description: 'Precision dent removal, panel beating, anti-rust underbody treatment, and factory-finish painting in an illuminated paint booth.',
-    imageSrc: '/services/denting-painting.jpg',
+    imageSrc: '/main/services/denting-painting.jpg',
     imageAlt: 'VahanXpert Indian auto painter refinishing car panel in modern paint booth',
     ctaText: 'Bodyshop Care',
     ctaHref: '/services',
@@ -54,7 +54,7 @@ export const servicesData: ServiceItem[] = [
    
     title: 'Car AC Repair & Climate Care',
     description: 'AC gas leak detection, compressor maintenance, automated refrigerant recharge, cooling coil cleaning, and cabin disinfection.',
-    imageSrc: '/services/ac-service.jpg',
+    imageSrc: '/main/services/ac-service.jpg',
     imageAlt: 'VahanXpert Indian AC technician recharging refrigerant in car workshop',
     ctaText: 'Book AC Service',
     ctaHref: '/services',
@@ -65,7 +65,7 @@ export const servicesData: ServiceItem[] = [
    
     title: 'Brake & Suspension Care',
     description: 'Brake pad replacement, disc rotor skimming, shock absorber overhaul, bushing checkups, and precision wheel balancing.',
-    imageSrc: '/services/brake-suspension.jpg',
+    imageSrc: '/main/services/brake-suspension.jpg',
     imageAlt: 'VahanXpert Indian mechanic servicing disc brake and suspension on car lift',
     ctaText: 'Inspect Brakes',
     ctaHref: '/services',

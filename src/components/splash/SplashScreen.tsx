@@ -34,7 +34,7 @@ export default function SplashScreen({
     let fadeInterval: NodeJS.Timeout | null = null;
 
     try {
-      audio = new Audio('/mixkit-car-start-ignition-1559.wav');
+      audio = new Audio('/main/mixkit-car-start-ignition-1559.wav');
       audio.volume = 0.8;
 
       const playPromise = audio.play();
@@ -145,7 +145,7 @@ export default function SplashScreen({
             {/* Lottie Car Animation */}
             <div className={styles.lottieWrapper}>
               <DotLottieReact
-                src="/Car.lottie"
+                src="/main/Car.lottie"
                 loop
                 autoplay
                 className={styles.lottiePlayer}

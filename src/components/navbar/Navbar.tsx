@@ -9,7 +9,7 @@ const items: CardNavItem[] = [
     label: 'Services',
     description: 'Complete multi-brand car care & repairs.',
     links: [
-      { label: 'All Services', href: '/services' },
+      { label: 'All Services', href: '/main/services' },
       { label: 'Book a Service', href: '#book-service' }
     ]
   },
@@ -17,7 +17,7 @@ const items: CardNavItem[] = [
     label: 'About',
     description: 'The story and mission behind VahanXpert.',
     links: [
-      { label: 'About Us', href: '/about' },
+      { label: 'About Us', href: '/main/about' },
     ]
   },
   {
@@ -32,17 +32,17 @@ const items: CardNavItem[] = [
     label: 'Policies',
     description: 'Official directory of all 35 VahanXpert policies.',
     links: [
-      { label: 'All Policies (35)', href: '/policies' },
-      { label: 'Privacy Policy', href: '/privacy' },
-      { label: 'Terms & Conditions', href: '/terms' },
-      { label: 'Parking & Custody', href: '/parking-custody-policy' }
+      { label: 'All Policies (35)', href: '/main/policies' },
+      { label: 'Privacy Policy', href: '/main/privacy' },
+      { label: 'Terms & Conditions', href: '/main/terms' },
+      { label: 'Parking & Custody', href: '/main/parking-custody-policy' }
     ]
   },
   {
     label: 'Contact',
     description: 'Get in touch with our team for service & claims.',
     links: [
-      { label: 'Contact Us', href: '/contact' },
+      { label: 'Contact Us', href: '/main/contact' },
       { label: 'Get Direction', href: 'https://maps.google.com/?cid=7884883098814316887&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF' }
     ]
   }
@@ -93,7 +93,7 @@ export default function Navbar() {
           }}
         >
           <CardNav
-            logo="/headerlogo.png"
+            logo="/main/headerlogo.png"
             logoAlt="VahanXpert"
             logoHref="/"
             logoHeight={44}

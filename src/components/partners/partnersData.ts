@@ -34,7 +34,7 @@ export const insurancePartners: Partner[] = [
     category: 'Motor & Auto',
     highlight: 'Cashless Claims',
     position: 'tl-outer',
-    imageSrc: '/insu_partners/ICICI Lombard.webp',
+    imageSrc: '/main/insu_partners/ICICI Lombard.webp',
     floatDelay: 0,
   },
   {
@@ -43,7 +43,7 @@ export const insurancePartners: Partner[] = [
     category: 'Motor & Auto',
     highlight: 'Instant Approval',
     position: 'tl-inner',
-    imageSrc: '/insu_partners/HDFC ERGO.png',
+    imageSrc: '/main/insu_partners/HDFC ERGO.png',
     floatDelay: 1.2,
   },
   {
@@ -52,7 +52,7 @@ export const insurancePartners: Partner[] = [
     category: 'Motor & Auto',
     highlight: 'Zero-Dep Cover',
     position: 'bl-outer',
-    imageSrc: '/insu_partners/Bajaj General.png',
+    imageSrc: '/main/insu_partners/Bajaj General.png',
     floatDelay: 0.6,
   },
   {
@@ -61,7 +61,7 @@ export const insurancePartners: Partner[] = [
     category: 'Motor & Auto',
     highlight: 'Express Survey',
     position: 'bl-inner',
-    imageSrc: '/insu_partners/SBI General.png',
+    imageSrc: '/main/insu_partners/SBI General.png',
     floatDelay: 1.8,
   },
 
@@ -72,7 +72,7 @@ export const insurancePartners: Partner[] = [
     category: 'Motor & Auto',
     highlight: 'Cashless Garage',
     position: 'tr-inner',
-    imageSrc: '/insu_partners/Reliance.jpeg',
+    imageSrc: '/main/insu_partners/Reliance.jpeg',
     floatDelay: 0.8,
   },
   {
@@ -81,7 +81,7 @@ export const insurancePartners: Partner[] = [
     category: 'Motor & Auto',
     highlight: 'Accidental Cover',
     position: 'tr-outer',
-    imageSrc: '/insu_partners/Chola MS.png',
+    imageSrc: '/main/insu_partners/Chola MS.png',
     floatDelay: 2.1,
   },
   {
@@ -90,7 +90,7 @@ export const insurancePartners: Partner[] = [
     category: 'Motor & Auto',
     highlight: 'Govt. Authorized',
     position: 'br-inner',
-    imageSrc: '/insu_partners/United India.webp',
+    imageSrc: '/main/insu_partners/United India.webp',
     floatDelay: 1.5,
   },
   {
@@ -99,7 +99,7 @@ export const insurancePartners: Partner[] = [
     category: 'Motor & Auto',
     highlight: 'Quick Settlement',
     position: 'br-outer',
-    imageSrc: '/insu_partners/Liberty.jpeg',
+    imageSrc: '/main/insu_partners/Liberty.jpeg',
     floatDelay: 0.3,
   },
 
@@ -110,7 +110,7 @@ export const insurancePartners: Partner[] = [
     category: 'Motor & Auto',
     highlight: '100% Cashless',
     position: 'extra',
-    imageSrc: '/insu_partners/FGI.jpg',
+    imageSrc: '/main/insu_partners/FGI.jpg',
     floatDelay: 0.5,
   },
   {
@@ -119,7 +119,7 @@ export const insurancePartners: Partner[] = [
     category: 'Motor & Auto',
     highlight: 'Digital Claims',
     position: 'extra',
-    imageSrc: '/insu_partners/Zuno.png',
+    imageSrc: '/main/insu_partners/Zuno.png',
     floatDelay: 1.1,
   },
   {
@@ -128,7 +128,7 @@ export const insurancePartners: Partner[] = [
     category: 'Motor & Auto',
     highlight: 'Hassle-Free',
     position: 'extra',
-    imageSrc: '/insu_partners/Magma General.jpeg',
+    imageSrc: '/main/insu_partners/Magma General.jpeg',
     floatDelay: 1.7,
   },
   {
@@ -137,7 +137,7 @@ export const insurancePartners: Partner[] = [
     category: 'Motor & Auto',
     highlight: 'Complete Cover',
     position: 'extra',
-    imageSrc: '/insu_partners/Raheja QBE.png',
+    imageSrc: '/main/insu_partners/Raheja QBE.png',
     floatDelay: 0.9,
   },
 ];

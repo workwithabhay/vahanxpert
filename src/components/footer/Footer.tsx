@@ -79,7 +79,7 @@ export default function Footer() {
         <div className={styles.topRow}>
           <Link href="/" className={styles.brandLogo} aria-label="VahanXpert Homepage">
             <Image
-              src="/headerlogo.png"
+              src="/main/headerlogo.png"
               alt="VahanXpert"
               width={180}
               height={64}
@@ -250,7 +250,7 @@ export default function Footer() {
       {/* Very Bottom Center Graphic - Flush to the bottom with 0px space */}
       <div className={styles.bottomImageContainer}>
         <Image
-          src="/vx_footer.svg"
+          src="/main/vx_footer.svg"
           alt="Vexo Footer Graphic"
           width={2933}
           height={1482}

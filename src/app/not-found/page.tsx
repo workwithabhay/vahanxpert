@@ -16,7 +16,7 @@ export default function CustomNotFoundPage() {
       }}
     >
       <img
-        src="/404-car.jpeg"
+        src="/main/404-car.jpeg"
         alt="VahanXpert car repair"
         style={{
           width: '100%',

@@ -16,7 +16,7 @@ export default function NotFound() {
       }}
     >
       <img
-  src="/404-car.png"
+  src="/main/404-car.png"
   alt="VahanXpert car repair"
   style={{
     width: "100%",
